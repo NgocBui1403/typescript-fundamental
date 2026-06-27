@@ -1,0 +1,52 @@
+{
+  "validUsers": [
+    {
+      "email": "test@example.com",
+      "password": "Test@123",
+      "role": "customer"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "email": "wrong@example.com",
+      "password": "wrongpassword",
+      "description": "non-existent user"
+    },
+    {
+      "email": "test@example.com",
+      "password": "",
+      "description": "empty password"
+    },
+    {
+      "email": "",
+      "password": "Test@123",
+      "description": "empty email"
+    }
+  ],
+  "products": [
+    {
+      "id": 43,
+      "name": "MacBook",
+      "price": "$602.00",
+      "exTax": "$500.00"
+    },
+    {
+      "id": 40,
+      "name": "iPhone",
+      "price": "$123.20",
+      "exTax": "$101.00"
+    },
+    {
+      "id": 42,
+      "name": "Apple Cinema 30\"",
+      "price": "$110.00",
+      "exTax": "$90.00"
+    },
+    {
+      "id": 30,
+      "name": "Canon EOS 5D",
+      "price": "$98.00",
+      "exTax": "$80.00"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "my-playwright-framework",
+  "version": "1.0.0",
+  "description": "Playwright test automation framework",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui/",
+    "test:api": "playwright test tests/api/",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:dev": "playwright test --config=config/dev.config.ts",
+    "test:staging": "playwright test --config=config/staging.config.ts",
+    "test:dev:headed": "NODE_ENV=dev npx playwright test --headed",
+    "test:dev:ui": "NODE_ENV=dev npx playwright test --ui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.0.0",
+    "typescript": "^5.0.0"
+  }
+}
